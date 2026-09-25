@@ -16,6 +16,9 @@ const geistMono = Geist_Mono({
 export const metadata: Metadata = {
   title: "Ades Foods",
   description: "Premium African & Caribbean Foods",
+  icons: {
+    icon: "/favicon.png",
+  },
 };
 
 export default function RootLayout({
@@ -32,6 +35,10 @@ export default function RootLayout({
         {children}
         <Script
           src="https://widgets.easyappz.com/widget.js?client=adesfoods"
+          strategy="afterInteractive"
+        />
+        <Script
+          src="https://widgets.easyappz.com/voice-widget.js?client=ades"
           strategy="afterInteractive"
         />
       </body>
